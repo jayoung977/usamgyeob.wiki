@@ -1,0 +1,25 @@
+
+### Home
+
+## 팀원
+
+|                                                       최자영                                                       |                                                                         배기호                                                                         |                                                       김승윤                                                       |                                                       구교민                                                       |
+| :---------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------------: |
+| <img src="https://lh3.googleusercontent.com/fife/AMPSemc2lv9cqdwRvLl4k0k68NN8OL4MZmSTGFw_yhSxHrS7-eUoeqClgg1ZoI_NPvjbkOSsBwgYdMltcbGjbDvrzBolTY2FqPFx93mq9YsMOJZCtPl5RdzJX_MEpgTanpuhIVQ2Oiwk3XlRUKC1f4ZaFSvs3ehU7nts8mbWeZr_YGAdZ2QmsOi9jMUkykHhm93D8GhrVsLtAcL4qZx0sc-ojjyCEqJ9CUzLqIcCsJnTIfDGuGK_QeE7u9pSqKjqRWiXp2tix26OANfIQNudZKEwFc4UePl6cp3v1JJLCxRtN1-JsDSLXGqUQ8vTCRylKQUiN6IGR3Y5Vv_aPXDkODlBJ3oBIUvc2Yc-yiAnZdfQyi6QYjp5FEt0dPysvqVZ54n66YokoVQ_qnLfXo28Ldb3gtO5zeDUQIoFD3BsMSt1qsSVREnZLrq6XMAcxIh-xDeL-HI1fI91vkKRRstCkReTH8wzVuyC2BptO8nLjlM0lgMNLYMaQ6gyyUBCkx3IMuOgydFp26LzaYGt_APbI2zbT5k-F2gUtfO2Ew3AptSkbH-awTkwUrwARYzHGJJ18AROun80A5mjp9Fs6MxhQe_367hI7rHFbiN0Vt__dKi-omDqEAaPLD3Zd56T4DiQjg7iVZps9xY6fesV83_4OLt83wrWyDM9dCPRjQJ_xHr0QPV95-TVpmDfdIU219ZYVd9JkN61cvk_vBHvHA8q3V8J4EjqRf22ZzLDwj1tmkCvjkIH02fbVQUHEiewCsHsbZN825HxKrX77BwjuhcxGTTiL_29O24yrjbVJ2WR9ICsgwbURoatrfeJLJ5jEHbhR1in3AtihIqa338zt0r4y0BRt_Juss8ruhMHMQq4tl7r1ELG0fFLTs6wM_omLrKywGYKVdOkB51cGoMyf6JqdJ7ijnjof6a62zK0dJzLVxzOh-CbiugMTvR9M9bJZlFK3UetanHVm4XPlTxxW-AnO8ujB2_yZRaVYxM3XDZ-jEgqDcfdJ9Qmg8RQBKvkgvJjuC0OP2tqWD-8rabYL060VIRQB3r3D8tYAjC_e97fm-2HgvSU0ZInZ48yFuOuRkfQNV1sNTgFT7Kddgn7Ad8emMBTNvqeIVZpcSZoa78GGk-D35tjrY9LKd34DSQJC_8x91gCjVrvn6o0Qpj7n4biWre1C7dAnsVZFRMOZpqXhRFUUWUgoOt2i5ttQ1fJ39E6t-ueruYSJe2UkmeIHJgJ0CxWlt0Jig-rxLV9vnt-SiSX3vwpapwNGGavXXiOlOVoV3CtUERDw5Qt36ifWe-DwGNLtn2ekRNbJMt-2Gt2LLam75lljnqyFO9cmIwBIRq1EYQ9xKH34wr9FU6uIvwj_fZY-IbbPRpSmrm7BgnRDfqJOMGZC8TprKFbzXbOSgg1aiVYwPeH2JhAuo29Qovladv8hKl4OpGjiEbJqUgcvA4f87yBpukUFPiBZ7wLx3sBnBNCruTmZpxHAtU8rFuMhuWrqA=w1919-h969" alt="img" height="150px" width="150px" /> | <img src="#" alt="img" height="150px" width="150px" /> | <img src="#" alt="img" height="150px" width="150px" /> | <img src="#" alt="img" height="150px" width="150px" /> |
+|                                      [jayoung977](https://github.com/jayoung977)                                     |                                                           [baggy102](https://github.com/baggy102)                                                           |                                            [KIMSEUNGYOON](https://github.com/KIMSEUNGYOON)                                            |                                  [kiyomin0615](https://github.com/kiyomin0615)                                  |
+
+
+
+## 기술 스택
+
+## 데일리 스크럼 (2023-03-17 ~ 2023-03-24 )
+|월|화|수|목|금|토|
+|---|---|---|---|---|---|
+||||| [day1](https://github.com/jayoung977/test_team/wiki/TEST#test)|[day2](https://github.com/jayoung977/test_team/wiki/TEST#test)|
+|[day3](https://github.com/jayoung977/test_team/wiki/TEST#test)|[day4](https://github.com/jayoung977/test_team/wiki/TEST#test)|[day5](https://github.com/jayoung977/test_team/wiki/TEST#test)|[day6](https://github.com/jayoung977/test_team/wiki/TEST#test)|[day7](https://github.com/jayoung977/test_team/wiki/TEST#test)|[day8](https://github.com/jayoung977/test_team/wiki/TEST#test)|
+
+<tr>
+
+## 스프린트 회고
+* [1주차 스프린트 회고](https://github.com/jayoung977/test_team/wiki/TEST#test) 
+* [2주차 스프린트 회고](https://github.com/jayoung977/test_team/wiki/TEST#test) 
