@@ -1,5 +1,5 @@
 ## :one: Project
-* [화면 명세서](https://github.com/jayoung977/test_team/wiki/TEST#test) 
+* [화면 명세서](https://github.com/jayoung977/usamgyeob/wiki/%ED%99%94%EB%A9%B4-%EB%AA%85%EC%84%B8%EC%84%9C) 
 * [설계](https://github.com/jayoung977/test_team/wiki/TEST#test) 
 * [기술 선정 이유](https://github.com/jayoung977/test_team/wiki/TEST#test)
 * [프로젝트 구동 방법](https://github.com/jayoung977/test_team/wiki/TEST#test) 
