@@ -15,7 +15,7 @@
 ## 데일리 스크럼 (2023-03-17 ~ 2023-03-24 )
 |월|화|수|목|금|토|
 |---|---|---|---|---|---|
-||||| [day1](https://github.com/jayoung977/test_team/wiki/TEST#test)|[day2](https://github.com/jayoung977/test_team/wiki/TEST#test)|
+||||| [day1](https://github.com/jayoung977/usamgyeob/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-day1)|[day2](https://github.com/jayoung977/test_team/wiki/TEST#test)|
 |[day3](https://github.com/jayoung977/test_team/wiki/TEST#test)|[day4](https://github.com/jayoung977/test_team/wiki/TEST#test)|[day5](https://github.com/jayoung977/test_team/wiki/TEST#test)|[day6](https://github.com/jayoung977/test_team/wiki/TEST#test)|[day7](https://github.com/jayoung977/test_team/wiki/TEST#test)|[day8](https://github.com/jayoung977/test_team/wiki/TEST#test)|
 
 <tr>
