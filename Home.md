@@ -21,7 +21,7 @@
 <tr>
 
 ## 중간 피드백 내용
-* [중간 피드백 내용](#)
+* [중간 피드백 내용](https://github.com/jayoung977/usamgyeob/wiki/%EC%A4%91%EA%B0%84-%ED%94%BC%EB%93%9C%EB%B0%B1-%EB%82%B4%EC%9A%A9)
 
 ## 스프린트 회고
 * [1주차 스프린트 회고](#) 
