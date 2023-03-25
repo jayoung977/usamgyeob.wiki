@@ -16,13 +16,12 @@
 |월|화|수|목|금|토|
 |---|---|---|---|---|---|
 ||||| [day1](https://github.com/jayoung977/usamgyeob/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-day1)|[day2](https://github.com/jayoung977/usamgyeob/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-day2)|
-|[day3](https://github.com/jayoung977/usamgyeob/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-day3)|[day4](https://github.com/jayoung977/usamgyeob/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-day4)|[day5](https://github.com/jayoung977/usamgyeob/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-day5)|[day6](https://github.com/jayoung977/usamgyeob/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-day6)|[day7](https://github.com/jayoung977/usamgyeob/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-day7)|[day8](#)|
+|[day3](https://github.com/jayoung977/usamgyeob/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-day3)|[day4](https://github.com/jayoung977/usamgyeob/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-day4)|[day5](https://github.com/jayoung977/usamgyeob/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-day5)|[day6](https://github.com/jayoung977/usamgyeob/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-day6)|[day7](https://github.com/jayoung977/usamgyeob/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-day7)|최종 발표|
 
 <tr>
 
 ## 중간 피드백 내용
 * [중간 피드백 내용](https://github.com/jayoung977/usamgyeob/wiki/%EC%A4%91%EA%B0%84-%ED%94%BC%EB%93%9C%EB%B0%B1-%EB%82%B4%EC%9A%A9)
 
-## 스프린트 회고
-* [1주차 스프린트 회고](#) 
-* [2주차 스프린트 회고](#) 
+## 발표 자료
+* [발표 자료](https://docs.google.com/presentation/d/1rmwN0r01FEdrusKDC8wqEspR3msjS5aeuOTI9htD3fE/edit?usp=sharing)
