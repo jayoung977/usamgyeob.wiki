@@ -27,7 +27,7 @@
 * [발표 자료](https://docs.google.com/presentation/d/1rmwN0r01FEdrusKDC8wqEspR3msjS5aeuOTI9htD3fE/edit?usp=sharing)
 
 ## 최종 피드백 내용
-* [최종 피드백 내용](#)
+* [최종 피드백 내용](https://github.com/jayoung977/usamgyeob/wiki/%EC%B5%9C%EC%A2%85-%ED%94%BC%EB%93%9C%EB%B0%B1-%EB%82%B4%EC%9A%A9)
 
 ## 유지 보수 내용
 * [230328 맛집 상세페이지 중앙정렬](https://github.com/jayoung977/usamgyeob/wiki/230328-%EB%A7%9B%EC%A7%91-%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A4%91%EC%95%99%EC%A0%95%EB%A0%AC)
