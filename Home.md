@@ -33,6 +33,6 @@
 * [230328 맛집 상세페이지 중앙정렬](https://github.com/jayoung977/usamgyeob/wiki/230328-%EB%A7%9B%EC%A7%91-%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A4%91%EC%95%99%EC%A0%95%EB%A0%AC)
 * [230329 헤더 반응형으로 변경](https://github.com/jayoung977/usamgyeob/wiki/230329-%ED%97%A4%EB%8D%94-%EB%B0%98%EC%9D%91%ED%98%95%EC%9C%BC%EB%A1%9C-%EB%B3%80%EA%B2%BD)
 
-## 상장
+## 최우수상 
 
 https://drive.google.com/uc?id=19YYX45Rw0KPuK3qWa2BcNW10MimtfeXj
