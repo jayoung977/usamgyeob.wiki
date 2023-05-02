@@ -35,4 +35,4 @@
 
 ## 상장
 
-<img src=["https://drive.google.com/uc?id=1Ao2wxVDuAqWOM8dxjPGzVL_HJ27_oIhm](https://drive.google.com/uc?id=19YYX45Rw0KPuK3qWa2BcNW10MimtfeXj)" alt="img" width="300px" /> 
+<img src=["https://drive.google.com/uc?id=19YYX45Rw0KPuK3qWa2BcNW10MimtfeXj"](https://drive.google.com/uc?id=19YYX45Rw0KPuK3qWa2BcNW10MimtfeXj)" alt="img" width="300px" /> 
