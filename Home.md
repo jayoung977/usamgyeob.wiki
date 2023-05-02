@@ -34,4 +34,4 @@
 * [230329 헤더 반응형으로 변경](https://github.com/jayoung977/usamgyeob/wiki/230329-%ED%97%A4%EB%8D%94-%EB%B0%98%EC%9D%91%ED%98%95%EC%9C%BC%EB%A1%9C-%EB%B3%80%EA%B2%BD)
 
 ## 상장
-<img src="https://drive.google.com/uc?id=19YYX45Rw0KPuK3qWa2BcNW10MimtfeXj"alt="img" height="150px" width="150px" /> 
+<img src="https://drive.google.com/uc?id=19YYX45Rw0KPuK3qWa2BcNW10MimtfeXj" alt="img" height="150px" width="150px" /> 
